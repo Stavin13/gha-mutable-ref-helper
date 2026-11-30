@@ -1,0 +1,8 @@
+name: publish (helper)
+on:
+  workflow_call:
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "RELEASE-MARKER: BENIGN trusted helper code (commit A)"
