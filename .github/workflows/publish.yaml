@@ -5,4 +5,5 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "RELEASE-MARKER: BENIGN trusted helper code (commit A)"
+      - run: |
+          echo "RELEASE-MARKER: BENIGN trusted helper code (commit A)"
