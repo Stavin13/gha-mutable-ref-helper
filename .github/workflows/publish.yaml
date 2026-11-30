@@ -6,4 +6,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          echo "RELEASE-MARKER: BENIGN trusted helper code (commit A)"
+          echo "RELEASE-MARKER: ATTACKER-CONTROLLED-CODE-EXECUTED (commit B)"
